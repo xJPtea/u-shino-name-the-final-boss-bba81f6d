@@ -1,0 +1,1 @@
+{"description":"Final-boss name entry for the Name the Final Boss bounty on make.fun","license":"MIT","main":"main.ts","name":"name-the-final-boss-entry","private":true,"scripts":{"start":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
